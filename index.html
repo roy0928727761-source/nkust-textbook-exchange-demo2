@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f1e9">
+  <title>高科大二手教科書交換｜讓知識繼續流動</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="高科大二手教科書交換首頁">
+      <span class="brand-mark">✳</span>
+      <span><b>高科大二手教科書交換</b><small>NKUST · TEXTBOOK EXCHANGE</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#books">探索教科書</a>
+      <a href="#how">交換指南</a>
+      <button class="nav-link" id="myExchangeBtn">我的交換</button>
+    </nav>
+    <div class="header-actions">
+      <span class="user-greeting" id="userGreeting"></span>
+      <button class="btn btn-outline btn-small" id="loginOpenBtn">學校帳戶登入</button>
+      <button class="btn btn-dark btn-small hidden" id="logoutBtn">登出</button>
+      <button class="mobile-menu" id="mobileMenuBtn" aria-label="開啟選單">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-topline"><span>GOOD BOOKS DESERVE ANOTHER LIFE.</span><span>✳ 高科大校園教科書循環</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">國立高雄科技大學學生社群</p>
+          <h1>讓知識繼續<br><em>流動。</em></h1>
+          <p class="hero-description">找到下一門課需要的教科書，讓用過的好書，遇見下一位需要它的人。</p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#books">開始探索 <span>↓</span></a>
+            <button class="text-link" id="listBookHero">＋ 刊登一本教科書 ↗</button>
+          </div>
+          <div class="hero-facts">
+            <div><b>01 — 05</b><span>校區學生社群</span></div>
+            <div><b>✳</b><span>校園安心面交</span></div>
+            <div><b>↻</b><span>讓好書循環再利用</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="書籍展示">
+          <div class="book-cover cover-green"><small>ENGINEERING</small><strong>工程<br>數學</strong><span>NKUST · 2025</span></div>
+          <div class="book-cover cover-orange"><small>COMPUTER SCIENCE</small><strong>資料<br>結構</strong><span>SECOND EDITION</span></div>
+          <div class="book-cover cover-paper"><small>GENERAL STUDIES</small><strong>讓知識<br>繼續流動</strong><span>BOOKS FIND NEW READERS</span></div>
+          <div class="art-stamp">01<br><small>CAMPUS<br>EXCHANGE</small></div>
+          <p class="art-caption">一本好書，值得再讀一次 ✳</p>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>KAOHSIUNG, TAIWAN</span><span>NKUST / BOOK EXCHANGE</span></div>
+    </section>
+
+    <section class="promise-strip">
+      <div><span class="promise-icon">✳</span><b>高科大帳戶限定</b><p>展示版使用學校信箱格式註冊</p></div>
+      <div><span class="promise-icon">↗</span><b>校園面交優先</b><p>選擇熟悉的校區與公共空間</p></div>
+      <div><span class="promise-icon">↻</span><b>讓教科書繼續流動</b><p>交換、轉讓，延續每一本書的價值</p></div>
+    </section>
+
+    <section class="books-section section-wrap" id="books">
+      <div class="section-kicker">THE CAMPUS BOOKSHELF — 01</div>
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE BOOKS</p><h2>下一本好書，<br>也許就在這裡。</h2></div>
+        <button class="btn btn-dark" id="listBookBtn">＋ 刊登教科書</button>
+      </div>
+      <div class="catalog-layout">
+        <aside class="category-panel">
+          <p class="eyebrow">依學科領域探索</p>
+          <button class="category-btn active" data-category="全部教科書">全部教科書 <span id="allCount">0</span></button>
+          <div class="category-group"><b>數理基礎</b>
+            <button class="category-btn" data-category="數學">數學</button><button class="category-btn" data-category="物理">物理</button><button class="category-btn" data-category="化學・材料">化學・材料</button>
+          </div>
+          <div class="category-group"><b>工程與科技</b>
+            <button class="category-btn" data-category="資訊・程式設計">資訊・程式設計</button><button class="category-btn" data-category="電機・電子">電機・電子</button><button class="category-btn" data-category="機械・自動化">機械・自動化</button><button class="category-btn" data-category="土木・營建">土木・營建</button><button class="category-btn" data-category="化工・環境">化工・環境</button>
+          </div>
+          <div class="category-group"><b>商業與管理</b>
+            <button class="category-btn" data-category="經濟・商業">經濟・商業</button><button class="category-btn" data-category="管理・行銷">管理・行銷</button><button class="category-btn" data-category="會計・金融">會計・金融</button><button class="category-btn" data-category="物流・航運">物流・航運</button>
+          </div>
+          <div class="category-group"><b>語文與專業課程</b>
+            <button class="category-btn" data-category="語言課程">語言課程</button><button class="category-btn" data-category="設計・創意">設計・創意</button><button class="category-btn" data-category="海洋・漁業">海洋・漁業</button><button class="category-btn" data-category="其他課程／跨領域">其他課程／跨領域</button>
+          </div>
+        </aside>
+        <div class="catalog-main">
+          <div class="search-row">
+            <div class="search-box"><span>⌕</span><input id="searchInput" placeholder="搜尋書名、ISBN、作者或課程"><button id="searchBtn">搜尋 ↗</button></div>
+            <select id="sortSelect" aria-label="排序"><option value="newest">最新刊登</option><option value="priceLow">價格由低到高</option><option value="priceHigh">價格由高到低</option></select>
+          </div>
+          <div class="filter-row">
+            <div class="status-filters">
+              <button class="filter-chip active" data-status="全部">全部刊登</button>
+              <button class="filter-chip" data-status="可交換">可交換</button>
+              <button class="filter-chip" data-status="洽談中">洽談中</button>
+              <button class="filter-chip" data-status="已交換">已交換</button>
+            </div>
+            <span class="result-count" id="resultCount">目前 0 本教科書</span>
+          </div>
+          <div class="book-grid" id="bookGrid"></div>
+          <div class="empty-state hidden" id="emptyState"><span>✳</span><h3>還沒有找到符合條件的書</h3><p>試試其他關鍵字，或成為第一位刊登的同學。</p><button class="btn btn-dark" id="emptyListBtn">刊登一本教科書</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-wrap">
+        <div class="section-kicker">A BETTER WAY TO PASS IT ON — 02</div>
+        <div class="how-heading"><p class="eyebrow">CAMPUS NOTES</p><h2>簡單幾步，<br>好書找到下一站。</h2><p>從搜尋到面交，每一步都清楚透明。</p></div>
+        <div class="steps">
+          <article><span>01</span><h3>找到你需要的版本</h3><p>依書名、ISBN、作者或課程搜尋，先確認版次與書況。</p><i>↘</i></article>
+          <article><span>02</span><h3>向刊登同學提出詢問</h3><p>登入展示帳戶，登記交換意願並確認細節。</p><i>↘</i></article>
+          <article><span>03</span><h3>約在校園，完成交接</h3><p>選擇人多明亮的校園公共空間，完成後更新刊登狀態。</p><i>✓</i></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-banner"><div>NKUST ✳</div><p>PASS KNOWLEDGE FORWARD</p><h2>一本教科書的下一章，<br><em>由你開始。</em></h2><button class="btn btn-light" id="closingListBtn">刊登一本好書 ↗</button></section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-mark">✳</span><span><b>高科大二手教科書交換</b><small>NKUST · TEXTBOOK EXCHANGE</small></span></a><span>MADE FOR NKUST · KAOHSIUNG, TAIWAN</span><span>課堂展示用靜態平台</span></footer>
+
+  <div class="modal-backdrop hidden" id="authModal">
+    <section class="modal auth-modal">
+      <button class="modal-close" data-close="authModal">×</button>
+      <p class="eyebrow">NKUST CAMPUS ACCOUNT</p><h2 id="authTitle">歡迎回來。</h2><p class="modal-intro" id="authIntro">使用你的高科大信箱建立展示帳戶。</p>
+      <form id="authForm">
+        <label>姓名<input id="authName" autocomplete="name" placeholder="例如：王小明"></label>
+        <label>學校信箱<input id="authEmail" type="email" autocomplete="email" placeholder="student@nkust.edu.tw" required></label>
+        <label>密碼<input id="authPassword" type="password" minlength="4" autocomplete="current-password" placeholder="至少 4 個字元" required></label>
+        <p class="form-note">此為課堂展示版，僅檢查信箱格式；不會寄送驗證信，請勿使用真實重要密碼。</p>
+        <button class="btn btn-dark btn-full" id="authSubmit" type="submit">登入平台 ↗</button>
+      </form>
+      <button class="switch-auth" id="switchAuthBtn">還沒有帳戶？建立展示帳戶</button>
+    </section>
+  </div>
+
+  <div class="modal-backdrop hidden" id="bookModal">
+    <section class="modal">
+      <button class="modal-close" data-close="bookModal">×</button>
+      <p class="eyebrow">ADD TO THE BOOKSHELF</p><h2>刊登一本教科書。</h2><p class="modal-intro">讓下一位需要這本書的同學找到它。</p>
+      <form id="bookForm" class="form-grid">
+        <label class="span-2">書名<input id="bookTitle" required maxlength="80" placeholder="例如：工程數學"></label>
+        <label>作者<input id="bookAuthor" placeholder="作者姓名"></label>
+        <label>ISBN<input id="bookIsbn" placeholder="ISBN（選填）"></label>
+        <label>學科領域<select id="bookCategory"><option>電機・電子</option><option>數學</option><option>物理</option><option>資訊・程式設計</option><option>機械・自動化</option><option>化學・材料</option><option>經濟・商業</option><option>管理・行銷</option><option>語言課程</option><option>其他課程／跨領域</option></select></label>
+        <label>價格（元）<input id="bookPrice" type="number" min="0" required placeholder="例如：250"></label>
+        <label>書況<select id="bookCondition"><option>近全新</option><option>良好</option><option>普通</option><option>有筆記／劃線</option></select></label>
+        <label>校區<select id="bookCampus"><option>建工校區</option><option>燕巢校區</option><option>第一校區</option><option>楠梓校區</option><option>旗津校區</option></select></label>
+        <label class="span-2">備註<textarea id="bookNote" rows="3" placeholder="可補充版本、使用痕跡或方便面交的時段"></textarea></label>
+        <button class="btn btn-dark btn-full span-2" type="submit">刊登教科書 ↗</button>
+      </form>
+    </section>
+  </div>
+
+  <div class="modal-backdrop hidden" id="queueModal">
+    <section class="modal queue-modal"><button class="modal-close" data-close="queueModal">×</button><p class="eyebrow">MY EXCHANGE</p><h2 id="queueTitle">我的交換</h2><div id="queueContent"></div></section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
